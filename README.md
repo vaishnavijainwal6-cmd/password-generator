@@ -28,6 +28,7 @@ password-generator/
 │__ style.css
 │__ script.js
 │__ README.md
+|__ image,png
 ```
 
 ## ▶️ How to Run
